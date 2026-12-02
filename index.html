@@ -1,0 +1,49 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>영상 속 상품 링크</title>
+<meta name="description" content="쇼츠 영상에 나온 상품을 번호로 찾아 쿠팡에서 볼 수 있어요.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{--bg:#ffffff;--ink:#1d2129;--sub:#6b7280;--card:#f3f4f6;--press:#e7e9ed;--chip:#ffd600;--line:#e5e7eb}
+@media (prefers-color-scheme:dark){:root{--bg:#121417;--ink:#f2f3f5;--sub:#9aa1ab;--card:#1d2026;--press:#262a31;--line:#2a2e35}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.5}
+main{max-width:560px;margin:0 auto;padding:28px 16px 40px}
+h1{font-size:26px;font-weight:800;letter-spacing:-.02em}
+.lead{margin-top:6px;color:var(--sub);font-size:15px}
+.disc{margin-top:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;color:var(--sub);font-size:12.5px;line-height:1.45}
+ol{list-style:none;margin-top:20px;display:grid;gap:10px}
+a.card{display:flex;align-items:center;gap:14px;padding:10px;border-radius:16px;background:var(--card);color:inherit;text-decoration:none;scroll-margin-top:16px}
+a.card:active{background:var(--press)}
+a.card:focus-visible{outline:3px solid var(--chip);outline-offset:2px}
+a.card.hit{box-shadow:0 0 0 3px var(--chip)}
+.thumb{flex:0 0 92px;width:92px;height:92px;border-radius:12px;object-fit:cover;background:var(--line)}
+.body{min-width:0;flex:1}
+.no{display:inline-flex;min-width:38px;height:30px;padding:0 9px;align-items:center;justify-content:center;border-radius:9px;background:var(--chip);color:#1d2129;font-weight:800;font-size:18px;font-variant-numeric:tabular-nums}
+.name{margin-top:6px;font-size:16.5px;font-weight:700;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.go{margin-top:3px;font-size:13.5px;color:var(--sub)}
+footer{margin-top:24px;color:var(--sub);font-size:12.5px}
+</style></head><body><main>
+<h1>영상 속 상품</h1>
+<p class="lead">영상에서 본 번호를 눌러 주세요.</p>
+<p class="disc">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+<ol>
+<li><a class="card" id="n1" href="https://link.coupang.com/a/i9T3H2qJVs" target="_blank" rel="sponsored noopener">
+<img class="thumb" src="img/1.jpg" alt="" width="92" height="92" loading="lazy">
+<div class="body"><span class="no">1</span><p class="name">회전 정리 트레이</p><p class="go">쿠팡에서 보기</p></div></a></li>
+<li><a class="card" id="n2" href="https://link.coupang.com/a/i9T5ja8nmK" target="_blank" rel="sponsored noopener">
+<img class="thumb" src="img/2.jpg" alt="" width="92" height="92" loading="lazy">
+<div class="body"><span class="no">2</span><p class="name">무타공 접이식 욕실 선반</p><p class="go">쿠팡에서 보기</p></div></a></li>
+<li><a class="card" id="n3" href="https://link.coupang.com/a/i9T6UpUbIa" target="_blank" rel="sponsored noopener">
+<img class="thumb" src="img/3.jpg" alt="" width="92" height="92" loading="lazy">
+<div class="body"><span class="no">3</span><p class="name">충전식 LED 센서등 (옷장·서랍)</p><p class="go">쿠팡에서 보기</p></div></a></li>
+<li><a class="card" id="n4" href="https://link.coupang.com/a/i9yE7nb9m8" target="_blank" rel="sponsored noopener">
+<img class="thumb" src="img/4.jpg" alt="" width="92" height="92" loading="lazy">
+<div class="body"><span class="no">4</span><p class="name">무선 충전 양방향 벽등</p><p class="go">쿠팡에서 보기</p></div></a></li>
+</ol>
+<footer>가격·재고는 쿠팡에서 바뀔 수 있어요 · 2026.12.03 갱신</footer>
+</main><script>
+function go(){document.querySelectorAll('.hit').forEach(function(x){x.classList.remove('hit')});var h=location.hash.replace('#','');if(!h)return;var e=document.getElementById('n'+h);if(!e)return;e.classList.add('hit');e.scrollIntoView({block:'start'});}go();window.addEventListener('hashchange',go);
+</script></body></html>
